@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description"
+        content="Test your knowledge through this art-themed quiz. Discover multiple artists, their creations and life.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Art Quiz Game</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: #efe1fc;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: indigo;
+            margin-top: 0;
+            width: 100%;
+            padding: 30px 0;
+            text-align: center;
+            color: white;
+            font-size: 40px;
+        }
+
+        img {
+            border-radius: 9px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        button {
+            border: none;
+            border-radius: 10px;
+            color: white;
+            background-color: indigo;
+            padding: 9px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        .quiz {
+            margin: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="quiz-title">
+        <h1>Quiz Game!</h1>
+    </div>
+
+    <div class="quiz">
+        <p>
+            <strong>
+                Question #1: Which artist painted <em>Nighthawks</em>?
+            </strong>
+        </p>
+
+        <img
+            src="https://smarthistory.org/wp-content/uploads/2024/12/1-Nighthawks_by_Edward_Hopper_1942.jpg"
+            alt="An image of the painting Nighthawks"
+            width="350"
+            height="200">
+
+        <br><br>
+
+        <button onclick="pabloPicasso(this)">Pablo Picasso</button>
+
+        <button onclick="claudeMonet(this)">Claude Monet</button>
+
+        <button onclick="edwardHopper(this)">Edward Hopper</button>
+
+        <p class="result"></p>
+    </div>
+
+    <script>
+        function pabloPicasso(btn) {
+            let result = document.querySelector(".result");
+
+            result.innerText = "Wrong answer. Try again!";
+            result.style.color = "#c62828";
+
+            btn.style.backgroundColor = "#c62828";
+        }
+
+        function claudeMonet(btn) {
+            let result = document.querySelector(".result");
+
+            result.innerText = "Wrong answer. Try again!";
+            result.style.color = "#c62828";
+
+            btn.style.backgroundColor = "#c62828";
+        }
+
+        function edwardHopper(btn) {
+            let result = document.querySelector(".result");
+
+            result.innerText = "Correct answer! You won!";
+            result.style.color = "#2e7d32";
+
+            btn.style.backgroundColor = "#2e7d32";
+        }
+    </script>
+
+</body>
+</html>
